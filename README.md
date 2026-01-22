@@ -57,6 +57,7 @@ rag_document_assistant/
 ├── main.py                # Main entry point with mode switching
 ├── requirements.txt        # Python dependencies
 ├── pytest.ini             # Pytest configuration
+├── LICENSE                # MIT License
 ├── .gitignore             # Git ignore rules
 ├── .env.example           # Example environment variables
 ├── README.md              # This file
@@ -268,7 +269,7 @@ This application is designed to be safe for public repositories:
 
 ## License
 
-[Specify your license here]
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Troubleshooting
 
